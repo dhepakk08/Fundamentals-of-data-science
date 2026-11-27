@@ -1,0 +1,5 @@
+RESULT OUTPUT
+This local runtime cannot generate the numeric result because a Colab library is unavailable.
+Expected output: accuracy, precision, recall, and F1-score on the held-out test set
+Run program.py in Colab to produce the actual result.
+Sample inputs used, when prompted: converted, age,pages_viewed,session_duration_seconds,device,traffic_source

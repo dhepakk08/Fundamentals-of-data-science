@@ -1,0 +1,7 @@
+SAMPLE RUN OUTPUT
+             mean       std   min   max  range
+city                                          
+Algiers  64.47239  9.711303  42.3  88.1   45.8
+Highest range Algiers Most consistent Algiers
+
+[Exit code: 0]

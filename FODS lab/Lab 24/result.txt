@@ -1,0 +1,5 @@
+RESULT OUTPUT
+This local runtime cannot generate the numeric result because a Colab library is unavailable.
+Expected output: predicted class (condition absent/present) for the entered patient values
+Run program.py in Colab to produce the actual result.
+Sample inputs used, when prompted: 5, 42, 110, 26, 120

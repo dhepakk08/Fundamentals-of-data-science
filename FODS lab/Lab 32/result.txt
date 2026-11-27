@@ -1,0 +1,5 @@
+RESULT OUTPUT
+This local runtime cannot generate the numeric result because a Colab library is unavailable.
+Expected output: area-price correlation, R2, MAE, RMSE, and fitted regression plot
+Run program.py in Colab to produce the actual result.
+Sample inputs used, when prompted: none

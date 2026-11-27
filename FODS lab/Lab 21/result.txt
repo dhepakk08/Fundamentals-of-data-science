@@ -1,0 +1,5 @@
+RESULT OUTPUT
+This local runtime cannot generate the numeric result because a Colab library is unavailable.
+Expected output: sample mean in ppm, confidence interval, observed margin of error, and approximate sample size
+Run program.py in Colab to produce the actual result.
+Sample inputs used, when prompted: 50, 95, 5

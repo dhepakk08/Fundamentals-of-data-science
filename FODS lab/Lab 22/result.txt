@@ -1,0 +1,5 @@
+RESULT OUTPUT
+This local runtime cannot generate the numeric result because a Colab library is unavailable.
+Expected output: selected-category sample count, average rating, and confidence interval for the mean
+Run program.py in Colab to produce the actual result.
+Sample inputs used, when prompted: 95

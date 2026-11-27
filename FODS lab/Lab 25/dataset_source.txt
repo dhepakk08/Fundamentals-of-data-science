@@ -1,0 +1,1 @@
+This lab uses sklearn.datasets.load_iris() inside program.py. No CSV upload is required.

@@ -1,0 +1,5 @@
+RESULT OUTPUT
+This local runtime cannot generate the numeric result because a Colab library is unavailable.
+Expected output: top five players by goals and salary, average age, older players, and position bar chart
+Run program.py in Colab to produce the actual result.
+Sample inputs used, when prompted: none

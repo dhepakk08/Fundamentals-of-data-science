@@ -1,0 +1,5 @@
+RESULT OUTPUT
+This local runtime cannot generate the numeric result because a Colab library is unavailable.
+Expected output: test accuracy/classification report and churn prediction
+Run program.py in Colab to produce the actual result.
+Sample inputs used, when prompted: 400, 24, 70, 1

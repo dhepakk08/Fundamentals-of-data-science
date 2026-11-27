@@ -1,0 +1,5 @@
+RESULT OUTPUT
+This local runtime cannot generate the numeric result because a Colab library is unavailable.
+Expected output: cluster number assigned to the entered shopping profile
+Run program.py in Colab to produce the actual result.
+Sample inputs used, when prompted: 3, 5000, 12, 400
